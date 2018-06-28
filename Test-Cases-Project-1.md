@@ -6,8 +6,8 @@ Ajax |Open Weather | 1. Navigate to home <br> 2.Click on pulsating blue icon on 
 New Technology or Library |Materialize  | 1. Navigate to home <br> 2.Click on pulsating blue icon on right <br> 3. Expand any collapsible header | Collapsible header is part of materialize library
 Polished Front end| 1. Materialize <br> 2. Scroll to reveal footers <br> 3. Nav Bar <br> 4. Multi page navigation with consitant branding|
 Good Quality coding standards| 1. Commenting <br> 2. Formatting <br>|
-Use of repeating elements| 1. Players list <br> 2. Events| 1. Click on Admin in navigation <br> 2. Click on player list | Players list is displayed from firebase
+Use of repeating elements| 1. Players list <br> 2. Events| 1. Click on Admin in navigation <br> 2. Click on player list | Players list is displayed from firebase in a tabular format
 Use of bootstrap or alternative| Materialize |
-Deployed to GitHub or Firebase| Yes, Fire base might be utilized |
-User Input Validation| Yes, administrative features to have validation rules applies |
-Business requirements from potential users| Interviews |
+Deployed to GitHub or Firebase| Deployed to Git Hub |
+User Input Validation| Registration Form | 1. Click on Register from nav <br> 2. Scroll to find subnit info button on form <br> Hit Submit without filling data or partial fields complete | Validation modal is displayed enumerating all fields that are left unfilled
+
