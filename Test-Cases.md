@@ -1,4 +1,3 @@
-[Deployed Site](https://jocelyntse.github.io/project-1-group-5/)
 Item | Description | Test Case | Expected Outcome
 -----|-------------|-----------|------------------
 API#1 |Google Maps | 1. Scroll to reveal the footer <br> 2.Click on map <br> 3. Enter from address into map <br> 4. Click on right arrow to reveal directions | Map is displayed in a model <br> Walking directions are displayed in a separate model
