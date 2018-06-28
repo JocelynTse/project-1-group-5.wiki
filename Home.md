@@ -1,4 +1,4 @@
-Welcome to the project-1-group-5 wiki!
+# Test Cases
 
 Item | Description | Test Case | Expected Outcome
 -----|-------------|-----------|------------------
