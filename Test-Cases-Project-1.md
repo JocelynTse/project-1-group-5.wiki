@@ -4,10 +4,7 @@ API#1 |Google Maps | 1. Scroll to reveal the footer <br> 2.Click on map <br> 3. 
 API#2 |Open Weather | 1. Navigate to home <br> 2.Click on pulsating blue icon on right <br> 3. Expand Weather (3 Day Watch)| 3 day weather forecast is displayed starting today
 Ajax |Open Weather | 1. Navigate to home <br> 2.Click on pulsating blue icon on right <br> 3. Expand Weather (3 Day Watch)| 3 day weather forecast is displayed starting today
 New Technology or Library |Materialize  | 1. Navigate to home <br> 2.Click on pulsating blue icon on right <br> 3. Expand any collapsible header | Collapsible header is part of materialize library
-
-
-
-Polished Front end| Yes, this will be wire framed prior to start |
+Polished Front end| Materialize <br> Scroll to reveal footers <br> Nav Bar <br> Multi page navigation with consitant branding|
 Good Quality coding standards| Yes |
 Use of repeating elements| Membership tables, Sporting events presentation, Apparel and Equipment presentation|
 Use of bootstrap or alternative| Materialize |
