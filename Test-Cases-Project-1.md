@@ -6,7 +6,7 @@ Ajax |Open Weather | 1. Navigate to home <br> 2.Click on pulsating blue icon on 
 New Technology or Library |Materialize  | 1. Navigate to home <br> 2.Click on pulsating blue icon on right <br> 3. Expand any collapsible header | Collapsible header is part of materialize library
 Polished Front end| 1. Materialize <br> 2. Scroll to reveal footers <br> 3. Nav Bar <br> 4. Multi page navigation with consitant branding|
 Good Quality coding standards| 1. Commenting <br> 2. Formatting <br>|
-Use of repeating elements| Membership tables, Sporting events presentation, Apparel and Equipment presentation|
+Use of repeating elements| 1. Players list <br> 2. Events| 1. Click on Admin in navigation <br> 2. Click on player list | Players list is displayed from firebase
 Use of bootstrap or alternative| Materialize |
 Deployed to GitHub or Firebase| Yes, Fire base might be utilized |
 User Input Validation| Yes, administrative features to have validation rules applies |
