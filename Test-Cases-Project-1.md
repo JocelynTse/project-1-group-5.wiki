@@ -5,7 +5,7 @@ API#2 |Open Weather | 1. Navigate to home <br> 2.Click on pulsating blue icon on
 Ajax |Open Weather | 1. Navigate to home <br> 2.Click on pulsating blue icon on right <br> 3. Expand Weather (3 Day Watch)| 3 day weather forecast is displayed starting today
 New Technology or Library |Materialize  | 1. Navigate to home <br> 2.Click on pulsating blue icon on right <br> 3. Expand any collapsible header | Collapsible header is part of materialize library
 Polished Front end| 1. Materialize <br> 2. Scroll to reveal footers <br> 3. Nav Bar <br> 4. Multi page navigation with consitant branding|
-Good Quality coding standards| Yes |
+Good Quality coding standards| 1. Commenting <br> 2. Formatting <br>|
 Use of repeating elements| Membership tables, Sporting events presentation, Apparel and Equipment presentation|
 Use of bootstrap or alternative| Materialize |
 Deployed to GitHub or Firebase| Yes, Fire base might be utilized |
